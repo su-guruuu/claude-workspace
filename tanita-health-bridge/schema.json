@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/tanita-fit-measurement.schema.json",
+  "title": "TANITA FIT Measurement Record",
+  "description": "Single body composition measurement from TANITA FIT, extracted from screenshots and used as input for the iOS Shortcut that writes to Apple Health.",
+  "type": "object",
+  "required": ["date", "whole_body"],
+  "additionalProperties": false,
+  "properties": {
+    "date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Measurement timestamp in ISO 8601 with timezone, e.g. 2026-04-27T19:34:00+09:00"
+    },
+    "whole_body": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "weight_kg":              {"type": "number", "minimum": 0},
+        "bmi":                    {"type": "number", "minimum": 0},
+        "body_fat_percent":       {"type": "number", "minimum": 0, "maximum": 100},
+        "visceral_fat_level":     {"type": "number", "minimum": 0},
+        "muscle_mass_kg":         {"type": "number", "minimum": 0},
+        "estimated_bone_mass_kg": {"type": "number", "minimum": 0},
+        "basal_metabolism_kcal":  {"type": "number", "minimum": 0},
+        "body_age_years":         {"type": "number", "minimum": 0},
+        "muscle_quality_score":   {"type": "number"},
+        "athlete_index":          {"type": "number"},
+        "fat_mass_kg":            {"type": "number", "minimum": 0},
+        "fat_free_mass_kg":       {"type": "number", "minimum": 0},
+        "body_water_kg":          {"type": "number", "minimum": 0},
+        "body_water_percent":     {"type": "number", "minimum": 0, "maximum": 100},
+        "protein_mass_kg":        {"type": "number", "minimum": 0},
+        "smi":                    {"type": "number"}
+      }
+    },
+    "regional_muscle_mass_kg": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "trunk":     {"type": "number"},
+        "left_arm":  {"type": "number"},
+        "right_arm": {"type": "number"},
+        "left_leg":  {"type": "number"},
+        "right_leg": {"type": "number"}
+      }
+    },
+    "regional_fat": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["kg", "percent"],
+        "properties": {
+          "kg":      {"type": "number"},
+          "percent": {"type": "number"},
+          "rating":  {"type": "string"}
+        }
+      }
+    },
+    "phase_angle": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "whole_body": {"type": "number"},
+        "left_half":  {"type": "number"},
+        "right_half": {"type": "number"},
+        "left_arm":   {"type": "number"},
+        "right_arm":  {"type": "number"},
+        "left_leg":   {"type": "number"},
+        "right_leg":  {"type": "number"},
+        "lower_body": {"type": "number"}
+      }
+    },
+    "leg_muscle_score": {"type": "number"},
+    "body_type":        {"type": "string"}
+  }
+}

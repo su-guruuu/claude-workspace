@@ -1,0 +1,47 @@
+{
+  "date": "2026-04-27T19:34:00+09:00",
+  "whole_body": {
+    "weight_kg": 82.6,
+    "bmi": 26.1,
+    "body_fat_percent": 24.3,
+    "visceral_fat_level": 12,
+    "muscle_mass_kg": 59.3,
+    "estimated_bone_mass_kg": 3.2,
+    "basal_metabolism_kcal": 1766,
+    "body_age_years": 40,
+    "muscle_quality_score": 68,
+    "athlete_index": 71,
+    "fat_mass_kg": 20.1,
+    "fat_free_mass_kg": 62.5,
+    "body_water_kg": 43.7,
+    "body_water_percent": 52.9,
+    "protein_mass_kg": 15.6,
+    "smi": 9.27
+  },
+  "regional_muscle_mass_kg": {
+    "trunk": 29.9,
+    "left_arm": 2.9,
+    "right_arm": 3.2,
+    "left_leg": 11.6,
+    "right_leg": 11.7
+  },
+  "regional_fat": {
+    "trunk":     {"kg": 11.8, "percent": 27.4, "rating": "多い"},
+    "left_arm":  {"kg": 0.8,  "percent": 21.3, "rating": "多い"},
+    "right_arm": {"kg": 0.8,  "percent": 19.5, "rating": "多い"},
+    "left_leg":  {"kg": 3.4,  "percent": 21.5, "rating": "標準"},
+    "right_leg": {"kg": 3.3,  "percent": 21.1, "rating": "標準"}
+  },
+  "phase_angle": {
+    "whole_body": 6.3,
+    "left_half":  6.2,
+    "right_half": 6.3,
+    "left_arm":   6.0,
+    "right_arm":  6.1,
+    "left_leg":   6.3,
+    "right_leg":  6.6,
+    "lower_body": 6.6
+  },
+  "leg_muscle_score": 98,
+  "body_type": "肥満型"
+}
