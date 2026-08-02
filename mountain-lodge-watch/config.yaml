@@ -1,0 +1,26 @@
+# 監視対象の山小屋一覧。
+# url は各宿の空室確認ページ（実サイト確認後に正確なURLへ差し替える）。
+notify:
+  email_to: guruguru.sgr@gmail.com
+
+# 監視条件（当面すべての宿で共通）
+default_conditions:
+  party_size: 2
+  room_type: private   # private = 個室 / shared = 相部屋・雑魚寝
+  days_of_week: [Saturday]
+
+targets:
+  - id: raichoso
+    name: 雷鳥荘
+    scraper: raichoso
+    url: https://www.raichoso.com/reserve.html  # TODO: 実際の空室確認ページに要修正
+
+  - id: mikuri
+    name: みくりが池温泉
+    scraper: mikuri
+    url: https://www.mikuri.com/stay/  # TODO: 予約サイト(じゃらん等)の直リンクに要修正
+
+  - id: murodo_sanso
+    name: 室堂山荘
+    scraper: murodo_sanso
+    url: https://TBD  # TODO: 予約ページURLを確認して差し替える
